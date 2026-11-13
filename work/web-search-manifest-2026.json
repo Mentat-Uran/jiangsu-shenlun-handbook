@@ -1,0 +1,141 @@
+{
+  "exam_year": 2026,
+  "actual_exam_date": "2025-12-07",
+  "search_date": "2026-11-11",
+  "search_scope": "查找江苏省考申论 A/B/C 类完整给定资料题本及可核对原件；不以答案解析或零散回忆拼成试卷。",
+  "search_queries": [
+    "2026 江苏省考 申论 A/B/C 真题 PDF 给定资料 原题",
+    "2026 江苏省考申论 A 类 标准 品牌 真题 材料",
+    "2026 江苏省考申论 B 类 融合理念 康和路 真题",
+    "2026 江苏省考申论 C 类 无人机 花菇 资料 真题"
+  ],
+  "official_exam_notice": {
+    "url": "https://www.jsxf.gov.cn/tzgg/art/2025/art_0b70c8f3fb4f2c5d852180928e946634.html",
+    "finding": "确认 2026 年度考试于 2025-12-07 举行，设 A、B、C 类；不提供申论题面。"
+  },
+  "candidate_sources": [
+    {
+      "class": "A",
+      "url": "https://www.yeyulingfeng.com/a/1110030.html",
+      "finding": "列出部分题目设问、答案要点及标准与品牌主题；未提供完整给定资料原文。",
+      "decision": "仅作线索，不入库"
+    },
+    {
+      "class": "B",
+      "url": "https://sjds.net/595993.html",
+      "finding": "列出融合主题及部分题目、参考答案；未提供完整给定资料原文。",
+      "decision": "仅作线索，不入库"
+    },
+    {
+      "class": "C",
+      "url": "https://www.eoffcn.com/kszx/detail/1918052.html",
+      "finding": "考后分析提到无人机源头治理、花菇产业发展宣讲等主题和题型；未提供完整给定资料原文。",
+      "decision": "仅作线索，不入库"
+    },
+    {
+      "class": "A/B/C",
+      "url": "https://www.eoffcn.com/kszx/detail/1918051.html",
+      "finding": "概述标准与品牌、执法融合、特色产业等主题；属于考后分析，不是题面。",
+      "decision": "仅作线索，不入库"
+    },
+    {
+      "class": "A",
+      "url": "https://www.nextgwy.com/",
+      "finding": "网站宣传提供付费的 2026 江苏 A 类完整题卷。",
+      "decision": "未购买，不入库"
+    }
+  ],
+  "rejected_candidates": [
+    {
+      "class": "C",
+      "url": "https://www.renrendoc.com/paper/532729480.html",
+      "reason": "上传文档中的村庄、电商和美丽庭院材料与多份 2026 C 类考后主题摘要不一致，上传者与版本无法独立核验。"
+    },
+    {
+      "class": "C",
+      "url": "https://wenku.baidu.com/view/bc868d25ad8271fe910ef12d2af90242a895ab8b.html",
+      "reason": "可见片段包含乡村 CEO 等内容，该主题也见于 2025 C 类回忆材料；无法证明该文档为 2026 原题，故不采纳。"
+    }
+  ],
+  "result": "2026-11-11 的公开网络检索未找到可核验的完整 A/B/C 原卷。2026-11-13 用户提供三份考生回忆版 PDF，现已作为真题题面整理到本地；资料完整，版本仍未独立核验为官方原卷。",
+  "recheck": {
+    "date": "2026-11-13",
+    "question_sources": [
+      {
+        "class": "B",
+        "url": "https://congzhenggk.com/bishiti/shenlun/4421.html",
+        "cross_check": "https://www.sina.cn/news/detail/5241364830749134.html",
+        "finding": "网页含七则给定资料和四道设问。设问的资料编号及融合、AI 城管、康和路等主题与考后回忆相符。首题字数分别为 250 与 260。 用户提供的 B 类回忆版也含同一山东邹平警务案例，网页与附件的材料一相符。",
+        "decision": "作为第三方交叉来源保留；本地题面以用户提供的 PDF 为来源，不再因案例发生在山东而排除。"
+      },
+      {
+        "class": "A",
+        "url": "https://www.yeyulingfeng.com/a/1228951.html",
+        "finding": "品牌和标准的材料简述及指向公众号题本的链接；当前可核页面缺完整给定资料。"
+      },
+      {
+        "class": "C",
+        "url": "https://www.sina.cn/news/detail/5242726158177261.html",
+        "finding": "列出四道设问、分值与篇幅要求。"
+      },
+      {
+        "class": "C",
+        "url": "https://www.yeyulingfeng.com/a/1228403.html",
+        "finding": "可读六则资料转述；页面指向的微信公众号原文访问遇到环境验证，未核到完整题本。"
+      },
+      {
+        "class": "C",
+        "url": "https://max.book118.com/html/2026/1108/8064010077010140.shtm",
+        "finding": "同名上传件公开文本曾见卷首说明。2026-11-12 静态访问 HTTP 200 并显示题名，隔离浏览器访问返回 HTTP 468 和站点安全验证，完整材料未核实。"
+      },
+      {
+        "class": "A/B",
+        "url": "https://www.nextgwy.com/zhenti/jiangsu",
+        "finding": "公开目录列出 2026 A、B 卷，没有 2026 C 卷条目。"
+      }
+    ]
+  },
+  "user_provided_update": {
+    "received_date": "2026-11-13",
+    "provenance": "用户在本对话中提供的三份 PDF 附件",
+    "instruction": "按用户要求作为 2026 年江苏省考申论真题题面整理；来源字段仍标注为考生回忆版。",
+    "independent_official_verification": "未核验为官方原卷",
+    "conversion_scope": {
+      "A": "保留前三道短题，省略最后的 40 分文章题",
+      "B": "保留前三道短题，省略最后的 40 分文章题",
+      "C": "保留全部四题，包括最后的 40 分宣讲稿"
+    },
+    "files": [
+      {
+        "class": "A",
+        "source_file": "2026-A-考生回忆版.pdf",
+        "relative_path": "原始PDF/2026/2026-A-考生回忆版.pdf",
+        "pages": 5,
+        "sha256": "6291bcb6493c6151da64a1f9fa815067dfb2a12ece34b849d0d987d058e25657",
+        "markdown": "题库/2026/2026-A.md",
+        "included_short_questions": 3,
+        "omitted_AB_long_writing": true
+      },
+      {
+        "class": "B",
+        "source_file": "2026-B-考生回忆版.pdf",
+        "relative_path": "原始PDF/2026/2026-B-考生回忆版.pdf",
+        "pages": 7,
+        "sha256": "f1891f53315bdf594fd2a3cb3057fbde5dd6882bfc1a581c1ecb9feda2e6df48",
+        "markdown": "题库/2026/2026-B.md",
+        "included_short_questions": 3,
+        "omitted_AB_long_writing": true
+      },
+      {
+        "class": "C",
+        "source_file": "2026-C-考生回忆版.pdf",
+        "relative_path": "原始PDF/2026/2026-C-考生回忆版.pdf",
+        "pages": 6,
+        "sha256": "44b43798438385ca2f5e5b96e2397171c0e3b81c6319d12006960cb620cb10a2",
+        "markdown": "题库/2026/2026-C.md",
+        "included_short_questions": 4,
+        "omitted_AB_long_writing": false
+      }
+    ]
+  }
+}

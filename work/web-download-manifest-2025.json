@@ -1,0 +1,32 @@
+{
+  "source_name": "星光公考题库，页面标注考生回忆版",
+  "source_listing_url": "https://www.xingguanggongkao.com/Pc/ShenQuestion/paperList/subject_id/3/area_id/0/year/2025/correct_mode/0/p/1.html",
+  "exam_year": 2025,
+  "exam_date": "2024-12-08",
+  "files": [
+    {
+      "class": "A",
+      "filename": "2025-A-考生回忆版.pdf",
+      "pages": 7,
+      "bytes": 364676,
+      "sha256": "2e6b3ae8fb731b9e4c9639dc6130589e013799a1f9922c03697609f4135bff21",
+      "source_url": "https://upload.xingguanggongkao.com/admin/20251015/68ef5b0f46f14.pdf"
+    },
+    {
+      "class": "B",
+      "filename": "2025-B-考生回忆版.pdf",
+      "pages": 6,
+      "bytes": 294467,
+      "sha256": "7cac34e41bf5a10e1b56e8b141bd0ed8fa1e9f974ef5ff86595c482eec86547d",
+      "source_url": "https://upload.xingguanggongkao.com/admin/20251015/68ef5b28f3cd3.pdf"
+    },
+    {
+      "class": "C",
+      "filename": "2025-C-考生回忆版.pdf",
+      "pages": 7,
+      "bytes": 316808,
+      "sha256": "7cea104386a9651826e24162a6b58e91d1472345d0f6af1766987e9875e8a274",
+      "source_url": "https://upload.xingguanggongkao.com/admin/20251015/68ef5b3cec0f4.pdf"
+    }
+  ]
+}

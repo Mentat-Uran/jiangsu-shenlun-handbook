@@ -1,0 +1,101 @@
+{
+  "source": "Quark Drive folder 江苏公务员考试真题——申论05-24",
+  "range": "2021-2024 ABC",
+  "files": [
+    {
+      "filename": "2021年江苏省公考《申论》题（A卷）及参考答案.pdf",
+      "status": "already_present",
+      "bytes": 366142,
+      "sha256": "b101f895d95b61a0645563d46c89384a652ac01616bb28d0461350f7eda74cb3"
+    },
+    {
+      "filename": "2021年江苏省公考《申论》题（B卷）及参考答案.pdf",
+      "status": "downloaded",
+      "bytes": 312940,
+      "exit_code": 0,
+      "msg": "成功",
+      "sha256": "08dfc753345cdf2a8acfbd0abd6131bc16cbf89fba72c6b274e6a01fed6de388"
+    },
+    {
+      "filename": "2021年江苏省公考《申论》题（C卷）及参考答案.pdf",
+      "status": "downloaded",
+      "bytes": 330657,
+      "exit_code": 0,
+      "msg": "成功",
+      "sha256": "c8dce481e7580ab4c916caf6012f8108073357a5a029793a49533006be526516"
+    },
+    {
+      "filename": "2022年江苏公务员考试申论真题试卷（A卷）及答案.pdf",
+      "status": "downloaded",
+      "bytes": 323971,
+      "exit_code": 0,
+      "msg": "成功",
+      "sha256": "8da667ba7d33545f960a1d5509983208f0dcf55b3da23b23dbf8930b958d0358"
+    },
+    {
+      "filename": "2022年江苏公务员考试申论真题试卷（B卷）及答案.pdf",
+      "status": "downloaded",
+      "bytes": 331924,
+      "exit_code": 0,
+      "msg": "成功",
+      "sha256": "ccf958c8cdb3c45c141e049697181dc1e6879162cbbd46fc57930a8644b3378f"
+    },
+    {
+      "filename": "2022年江苏公务员考试申论真题试卷（C卷）及答案.pdf",
+      "status": "downloaded",
+      "bytes": 307992,
+      "exit_code": 0,
+      "msg": "成功",
+      "sha256": "6d5c996bdcd3bc5e83995449d5aa9658ffcbb5d1930d39e10d007f7b8678c0c2"
+    },
+    {
+      "filename": "2023年江苏省公考《申论》真题（A类）及参考答案.pdf",
+      "status": "downloaded",
+      "bytes": 399941,
+      "exit_code": 0,
+      "msg": "成功",
+      "sha256": "7db033af882404e20d33113a36b7a61f03a078797c5ed183982df732aea669dd"
+    },
+    {
+      "filename": "2023年江苏省公考《申论》真题（B类）及参考答案.pdf",
+      "status": "downloaded",
+      "bytes": 353055,
+      "exit_code": 0,
+      "msg": "成功",
+      "sha256": "e88cdaa3a44b38d21f7d122bf5f6144321b2c38583f47f58e77da279c2278d16"
+    },
+    {
+      "filename": "2023年江苏省公考《申论》真题（C类）及参考答案.pdf",
+      "status": "downloaded",
+      "bytes": 888390,
+      "exit_code": 0,
+      "msg": "成功",
+      "sha256": "2ac922708dba60a180d59e035261275cc773cc10bce3b28be0f3f13742d14fac"
+    },
+    {
+      "filename": "2024 年公务员江苏省考《申论》题（A卷）及参考答案.pdf",
+      "status": "downloaded",
+      "bytes": 492747,
+      "exit_code": 0,
+      "msg": "成功",
+      "sha256": "6656b4e4d1847b70f409e0ac52583ec20b7f51bb951e3d3a94bb97471d74dcc5"
+    },
+    {
+      "filename": "2024 年公务员江苏省考《申论》题（B卷）及参考答案.pdf",
+      "status": "downloaded",
+      "bytes": 393075,
+      "exit_code": 0,
+      "msg": "成功",
+      "sha256": "7bfaca6a9fd051ad791f7a94c0ceed5663ed13dae96f72414b08ef27608991a3"
+    },
+    {
+      "filename": "2024 年公务员江苏省考《申论》题（C卷）及参考答案.pdf",
+      "status": "downloaded",
+      "bytes": 421781,
+      "exit_code": 0,
+      "msg": "成功",
+      "sha256": "f673594e63577ba2e91b70b5c3ba5ce9dcccdf65460daff4d757e566196e5664"
+    }
+  ],
+  "notices": []
+}

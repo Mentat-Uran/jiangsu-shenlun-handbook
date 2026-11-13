@@ -1,0 +1,236 @@
+{
+  "scope": "2021-2026",
+  "sources": [
+    {
+      "name": "夸克网盘",
+      "path": "夸克网盘 / 公考 / 国省考➕事业单位 / 公务员国考省考2000-2025年真题 / 【省考】2000-2025真题pdf / 【15】江苏公务员考试真题pdf版 / 江苏公务员考试真题——申论05-24",
+      "years": "2021-2024",
+      "status": "网盘文件，未核实为官方版本"
+    },
+    {
+      "name": "星光公考题库",
+      "url": "https://www.xingguanggongkao.com/Pc/ShenQuestion/paperList/subject_id/3/area_id/0/year/2025/correct_mode/0/p/1.html",
+      "years": "2025",
+      "status": "第三方页面将 PDF 标注为考生回忆版；原件非官方发布"
+    },
+    {
+      "name": "用户提供附件",
+      "description": "2026 江苏省考申论 A/B/C 类考生回忆版 PDF",
+      "years": "2026",
+      "status": "用户提供并要求作为真题题面整理；来源版本保留为考生回忆版，未核验为官方定稿"
+    }
+  ],
+  "files": [
+    {
+      "exam_year": 2021,
+      "class": "A",
+      "source_filename": "2021年江苏省公考《申论》题（A卷）及参考答案.pdf",
+      "relative_path": "原始PDF/2021/2021年江苏省公考《申论》题（A卷）及参考答案.pdf",
+      "pages": 7,
+      "bytes": 366142,
+      "sha256": "b101f895d95b61a0645563d46c89384a652ac01616bb28d0461350f7eda74cb3",
+      "source_name": "夸克网盘",
+      "source_status": "网盘文件，未核实为官方版本"
+    },
+    {
+      "exam_year": 2021,
+      "class": "B",
+      "source_filename": "2021年江苏省公考《申论》题（B卷）及参考答案.pdf",
+      "relative_path": "原始PDF/2021/2021年江苏省公考《申论》题（B卷）及参考答案.pdf",
+      "pages": 7,
+      "bytes": 312940,
+      "sha256": "08dfc753345cdf2a8acfbd0abd6131bc16cbf89fba72c6b274e6a01fed6de388",
+      "source_name": "夸克网盘",
+      "source_status": "网盘文件，未核实为官方版本"
+    },
+    {
+      "exam_year": 2021,
+      "class": "C",
+      "source_filename": "2021年江苏省公考《申论》题（C卷）及参考答案.pdf",
+      "relative_path": "原始PDF/2021/2021年江苏省公考《申论》题（C卷）及参考答案.pdf",
+      "pages": 7,
+      "bytes": 330657,
+      "sha256": "c8dce481e7580ab4c916caf6012f8108073357a5a029793a49533006be526516",
+      "source_name": "夸克网盘",
+      "source_status": "网盘文件，未核实为官方版本"
+    },
+    {
+      "exam_year": 2022,
+      "class": "A",
+      "source_filename": "2022年江苏公务员考试申论真题试卷（A卷）及答案.pdf",
+      "relative_path": "原始PDF/2022/2022年江苏公务员考试申论真题试卷（A卷）及答案.pdf",
+      "pages": 8,
+      "bytes": 323971,
+      "sha256": "8da667ba7d33545f960a1d5509983208f0dcf55b3da23b23dbf8930b958d0358",
+      "source_name": "夸克网盘",
+      "source_status": "网盘文件，未核实为官方版本"
+    },
+    {
+      "exam_year": 2022,
+      "class": "B",
+      "source_filename": "2022年江苏公务员考试申论真题试卷（B卷）及答案.pdf",
+      "relative_path": "原始PDF/2022/2022年江苏公务员考试申论真题试卷（B卷）及答案.pdf",
+      "pages": 9,
+      "bytes": 331924,
+      "sha256": "ccf958c8cdb3c45c141e049697181dc1e6879162cbbd46fc57930a8644b3378f",
+      "source_name": "夸克网盘",
+      "source_status": "网盘文件，未核实为官方版本"
+    },
+    {
+      "exam_year": 2022,
+      "class": "C",
+      "source_filename": "2022年江苏公务员考试申论真题试卷（C卷）及答案.pdf",
+      "relative_path": "原始PDF/2022/2022年江苏公务员考试申论真题试卷（C卷）及答案.pdf",
+      "pages": 7,
+      "bytes": 307992,
+      "sha256": "6d5c996bdcd3bc5e83995449d5aa9658ffcbb5d1930d39e10d007f7b8678c0c2",
+      "source_name": "夸克网盘",
+      "source_status": "网盘文件，未核实为官方版本"
+    },
+    {
+      "exam_year": 2023,
+      "class": "A",
+      "source_filename": "2023年江苏省公考《申论》真题（A类）及参考答案.pdf",
+      "relative_path": "原始PDF/2023/2023年江苏省公考《申论》真题（A类）及参考答案.pdf",
+      "pages": 8,
+      "bytes": 399941,
+      "sha256": "7db033af882404e20d33113a36b7a61f03a078797c5ed183982df732aea669dd",
+      "source_name": "夸克网盘",
+      "source_status": "网盘文件，未核实为官方版本"
+    },
+    {
+      "exam_year": 2023,
+      "class": "B",
+      "source_filename": "2023年江苏省公考《申论》真题（B类）及参考答案.pdf",
+      "relative_path": "原始PDF/2023/2023年江苏省公考《申论》真题（B类）及参考答案.pdf",
+      "pages": 7,
+      "bytes": 353055,
+      "sha256": "e88cdaa3a44b38d21f7d122bf5f6144321b2c38583f47f58e77da279c2278d16",
+      "source_name": "夸克网盘",
+      "source_status": "网盘文件，未核实为官方版本"
+    },
+    {
+      "exam_year": 2023,
+      "class": "C",
+      "source_filename": "2023年江苏省公考《申论》真题（C类）及参考答案.pdf",
+      "relative_path": "原始PDF/2023/2023年江苏省公考《申论》真题（C类）及参考答案.pdf",
+      "pages": 12,
+      "bytes": 888390,
+      "sha256": "2ac922708dba60a180d59e035261275cc773cc10bce3b28be0f3f13742d14fac",
+      "source_name": "夸克网盘",
+      "source_status": "网盘文件，未核实为官方版本"
+    },
+    {
+      "exam_year": 2024,
+      "class": "A",
+      "source_filename": "2024 年公务员江苏省考《申论》题（A卷）及参考答案.pdf",
+      "relative_path": "原始PDF/2024/2024 年公务员江苏省考《申论》题（A卷）及参考答案.pdf",
+      "pages": 12,
+      "bytes": 492747,
+      "sha256": "6656b4e4d1847b70f409e0ac52583ec20b7f51bb951e3d3a94bb97471d74dcc5",
+      "source_name": "夸克网盘",
+      "source_status": "网盘文件，未核实为官方版本"
+    },
+    {
+      "exam_year": 2024,
+      "class": "B",
+      "source_filename": "2024 年公务员江苏省考《申论》题（B卷）及参考答案.pdf",
+      "relative_path": "原始PDF/2024/2024 年公务员江苏省考《申论》题（B卷）及参考答案.pdf",
+      "pages": 10,
+      "bytes": 393075,
+      "sha256": "7bfaca6a9fd051ad791f7a94c0ceed5663ed13dae96f72414b08ef27608991a3",
+      "source_name": "夸克网盘",
+      "source_status": "网盘文件，未核实为官方版本"
+    },
+    {
+      "exam_year": 2024,
+      "class": "C",
+      "source_filename": "2024 年公务员江苏省考《申论》题（C卷）及参考答案.pdf",
+      "relative_path": "原始PDF/2024/2024 年公务员江苏省考《申论》题（C卷）及参考答案.pdf",
+      "pages": 10,
+      "bytes": 421781,
+      "sha256": "f673594e63577ba2e91b70b5c3ba5ce9dcccdf65460daff4d757e566196e5664",
+      "source_name": "夸克网盘",
+      "source_status": "网盘文件，未核实为官方版本"
+    },
+    {
+      "exam_year": 2025,
+      "class": "A",
+      "source_filename": "2025-A-考生回忆版.pdf",
+      "relative_path": "原始PDF/2025/2025-A-考生回忆版.pdf",
+      "pages": 7,
+      "bytes": 364676,
+      "sha256": "2e6b3ae8fb731b9e4c9639dc6130589e013799a1f9922c03697609f4135bff21",
+      "source_name": "星光公考题库",
+      "source_status": "第三方页面标注为考生回忆版，非官方原件",
+      "source_url": "https://www.xingguanggongkao.com/Pc/ShenQuestion/paperList/subject_id/3/area_id/0/year/2025/correct_mode/0/p/1.html",
+      "direct_pdf_url": "https://upload.xingguanggongkao.com/admin/20251015/68ef5b0f46f14.pdf",
+      "exam_date": "2024-12-08"
+    },
+    {
+      "exam_year": 2025,
+      "class": "B",
+      "source_filename": "2025-B-考生回忆版.pdf",
+      "relative_path": "原始PDF/2025/2025-B-考生回忆版.pdf",
+      "pages": 6,
+      "bytes": 294467,
+      "sha256": "7cac34e41bf5a10e1b56e8b141bd0ed8fa1e9f974ef5ff86595c482eec86547d",
+      "source_name": "星光公考题库",
+      "source_status": "第三方页面标注为考生回忆版，非官方原件",
+      "source_url": "https://www.xingguanggongkao.com/Pc/ShenQuestion/paperList/subject_id/3/area_id/0/year/2025/correct_mode/0/p/1.html",
+      "direct_pdf_url": "https://upload.xingguanggongkao.com/admin/20251015/68ef5b28f3cd3.pdf",
+      "exam_date": "2024-12-08"
+    },
+    {
+      "exam_year": 2025,
+      "class": "C",
+      "source_filename": "2025-C-考生回忆版.pdf",
+      "relative_path": "原始PDF/2025/2025-C-考生回忆版.pdf",
+      "pages": 7,
+      "bytes": 316808,
+      "sha256": "7cea104386a9651826e24162a6b58e91d1472345d0f6af1766987e9875e8a274",
+      "source_name": "星光公考题库",
+      "source_status": "第三方页面标注为考生回忆版，非官方原件",
+      "source_url": "https://www.xingguanggongkao.com/Pc/ShenQuestion/paperList/subject_id/3/area_id/0/year/2025/correct_mode/0/p/1.html",
+      "direct_pdf_url": "https://upload.xingguanggongkao.com/admin/20251015/68ef5b3cec0f4.pdf",
+      "exam_date": "2024-12-08"
+    },
+    {
+      "exam_year": 2026,
+      "class": "A",
+      "source_filename": "2026-A-考生回忆版.pdf",
+      "relative_path": "原始PDF/2026/2026-A-考生回忆版.pdf",
+      "pages": 5,
+      "bytes": 282761,
+      "sha256": "6291bcb6493c6151da64a1f9fa815067dfb2a12ece34b849d0d987d058e25657",
+      "source_name": "用户提供附件",
+      "source_status": "用户提供的考生回忆版，按 2026 年江苏省考申论真题题面整理；未核验为官方原卷",
+      "exam_date": "2025-12-07"
+    },
+    {
+      "exam_year": 2026,
+      "class": "B",
+      "source_filename": "2026-B-考生回忆版.pdf",
+      "relative_path": "原始PDF/2026/2026-B-考生回忆版.pdf",
+      "pages": 7,
+      "bytes": 277126,
+      "sha256": "f1891f53315bdf594fd2a3cb3057fbde5dd6882bfc1a581c1ecb9feda2e6df48",
+      "source_name": "用户提供附件",
+      "source_status": "用户提供的考生回忆版，按 2026 年江苏省考申论真题题面整理；未核验为官方原卷",
+      "exam_date": "2025-12-07"
+    },
+    {
+      "exam_year": 2026,
+      "class": "C",
+      "source_filename": "2026-C-考生回忆版.pdf",
+      "relative_path": "原始PDF/2026/2026-C-考生回忆版.pdf",
+      "pages": 6,
+      "bytes": 268918,
+      "sha256": "44b43798438385ca2f5e5b96e2397171c0e3b81c6319d12006960cb620cb10a2",
+      "source_name": "用户提供附件",
+      "source_status": "用户提供的考生回忆版，按 2026 年江苏省考申论真题题面整理；未核验为官方原卷",
+      "exam_date": "2025-12-07"
+    }
+  ],
+  "text_extraction": "用于转换的临时文本不保留；可由 work/convert_papers.py 从本地 PDF 重新提取。"
+}
